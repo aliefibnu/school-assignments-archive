@@ -1,0 +1,9 @@
+# File Figma sumber berukuran besar (>100 MB, melebihi batas GitHub)
+project/KONSEP REDESIGN SOFICLOUD.fig
+KONSEP REDESIGN SOFICLOUD.fig
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
